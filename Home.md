@@ -8,3 +8,7 @@ The Epoch generator ensures packets are stamped with microsecond accuracy.  Note
 The RMII Interface buffers Ethernet data and generates a 32 bit wide data bus for writing into the SDRAM FIFO.  If left to run the RMII Interface will continue to send data to the FIFO until it is full.
 
 The Raspberry Pi SPI interface allows the user to read FIFO data, incrementing the FIFO read pointer until all data is flushed.  The user can also monitor the FIFO read and write pointers via the I2C Interface to prevent buffer overrun.
+
+![](https://github.com/JasonMur/PCAP-Generator/blob/master/IMG_0024.JPG)
+
+![](https://github.com/JasonMur/PCAP-Generator/blob/master/IMG_0026.JPG)
