@@ -8,8 +8,6 @@ This project builds on the previous 2 (I2CMatrix and DP83848) to create a PCAP i
 
 Again the project uses a slightly modified DP83848 development board and this time I used PMOD 2 to ensure a high speed connection to the RMII Interface and allow use of the NC connections for future use.
 
-https://github.com/JasonMur/DP83848-Controller/blob/master/DP83848mod.png
-
 ![](https://github.com/JasonMur/PCAP-Generator/blob/master/IMG_0024.JPG)
 
 ![](https://github.com/JasonMur/PCAP-Generator/blob/master/IMG_0026.JPG)
